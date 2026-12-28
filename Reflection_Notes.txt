@@ -1,0 +1,11 @@
+Reflection Notes
+
+Inheritance simplified the design by allowing Book, DVD, and Magazine classes to reuse common properties such as title and itemId from the LibraryItem parent class.
+
+The use of an abstract class provided a common structure for all library items and ensured that every subclass implemented the getLoanPeriodDays() method.
+
+Method overriding allowed each subclass to define its own loan period.
+
+Runtime polymorphism allowed different types of library items to be stored in a single List<LibraryItem> collection and execute their specific methods automatically.
+
+This approach reduced code duplication and improved code reusability and maintainability.
