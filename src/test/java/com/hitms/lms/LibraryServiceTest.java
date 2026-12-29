@@ -34,7 +34,7 @@ class LibraryServiceTest {
         service.addBook("Clean Code", 1);
         service.issueBook("Clean Code");
 
-        assertEquals(99, service.returnBook("Clean Code"));
+        assertEquals(1, service.returnBook("Clean Code"));
     }
 
     @Test
