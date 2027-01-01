@@ -1,16 +1,15 @@
-
 package com.hitms.lms;
 
 /**
- * Utility methods for calculating book prices.
+ * Provides utility methods for calculating book prices.
  */
 public class PriceUtils {
 
     /**
      * Calculates the total of the given prices.
      *
-     * @param prices array of prices
-     * @return total price
+     * @param prices array containing the prices
+     * @return sum of all prices
      */
     public static double calculateTotal(double[] prices) {
         double total = 0;
@@ -26,7 +25,7 @@ public class PriceUtils {
     /**
      * Calculates the average price.
      *
-     * @param prices array of prices
+     * @param prices array containing the prices
      * @return average price, or zero for an empty array
      */
     public static double calculateAverage(double[] prices) {
@@ -37,6 +36,11 @@ public class PriceUtils {
         return calculateTotal(prices) / prices.length;
     }
 
+    /**
+     * Demonstrates the price calculation methods.
+     *
+     * @param args command-line arguments
+     */
     public static void main(String[] args) {
         double[] prices = {100, 200, 300};
 
